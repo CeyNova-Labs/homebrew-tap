@@ -7,23 +7,23 @@ class CeynoxWatch < Formula
   # point at the same file.
   on_macos do
     on_arm do
-      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.4/ceynox-watch-0.2.4-macos-universal.tar.gz"
-      sha256 "777da77c092380f8a650cb8d4e0a5f66154a47947b835f3c3749277c19ba0f87"
+      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.5/ceynox-watch-0.2.5-macos-universal.tar.gz"
+      sha256 "a527b250195b6c6e5f3d80a8407499393ecf0294cf39292f75e9ad90c97c3ace"
     end
     on_intel do
-      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.4/ceynox-watch-0.2.4-macos-universal.tar.gz"
-      sha256 "777da77c092380f8a650cb8d4e0a5f66154a47947b835f3c3749277c19ba0f87"
+      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.5/ceynox-watch-0.2.5-macos-universal.tar.gz"
+      sha256 "a527b250195b6c6e5f3d80a8407499393ecf0294cf39292f75e9ad90c97c3ace"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.4/ceynox-watch-0.2.4-linux-aarch64.tar.gz"
-      sha256 "7ab4de7bff5db814d1397f6f717cdbefd0a89fc8fd661e6481350554a5393856"
+      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.5/ceynox-watch-0.2.5-linux-aarch64.tar.gz"
+      sha256 "0b3ae0083d4447d2a98e7b7264b8ca39a5488a4aca4e7ab0070437d9f0018914"
     end
     on_intel do
-      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.4/ceynox-watch-0.2.4-linux-x86_64.tar.gz"
-      sha256 "3ef2a392e3fbbecb4f00a658d4389c49070b713deab2b370a93be1d2e5481f7b"
+      url "https://github.com/CeyNova-Labs/ceynox-watch/releases/download/v0.2.5/ceynox-watch-0.2.5-linux-x86_64.tar.gz"
+      sha256 "2d7fe29d9b25dbd9601495a6a2b0ebb800bb716d1f4db44f6a8930df8b1436bf"
     end
   end
 
